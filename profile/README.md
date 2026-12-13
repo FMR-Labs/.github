@@ -13,42 +13,41 @@ Free VST3 plugins for guitarists, built around small neural networks that run in
   <img alt="Neural Preamp" title="Neural Preamp" src="docs/tapewriter.png" width=200>
 </p>
 
-
----
-
 ## What we build
 
-FMR Labs is an independent audio research and development project. We model guitar amplifiers, pedals and effects as **lightweight neural networks**, and ship them as free Windows VST3 plugins:
+FMR Labs is an independent audio research and development project. We model guitar amplifiers, pedals and effects as **lightweight neural networks**, and ship them as free Windows and macOS VST3 plugins:
 
 * **Amplifiers and preamps**: from crystal-clear cleans to high-gain modern tones.
 * **Drive and distortion pedals**: overdrives, distortions and boosts.
 * **Dynamics, modulation and time effects**: tools tailored for guitar.
 
-Browse the repositories of this organization for the current plugins and their downloads.
-
-## How it works
-
-| Block | Principle |
-|---|---|
-| **GRU neural network** | Each model is a small recurrent network (a GRU with 16 hidden units). It receives the input signal and the gain or drive setting, and outputs the processed signal sample by sample, so the response follows the knob instead of being a fixed snapshot. |
-| **Training on circuits** | Networks are trained on simulations of the original circuits, over many input levels and control settings, at 48 kHz. |
-| **Tone controls** | Each tone stack is measured as more than a thousand impulse responses, one per Bass, Middle and Treble combination. Every response is compared to the noon setting and reduced to a compact filter (a short cascade of biquads), then stored in a table sized for the best balance of precision and memory. At run time the plugin interpolates between table entries, so the knobs move the filter smoothly at a very low CPU cost. |
-| **Light and real time** | A small network means low CPU use. The engine runs at 48 kHz, with automatic resampling for other host sample rates. |
+| Name | Description | Repository | Release | Formats | Platforms |
+|---|---|---|---|---|---|
+| **Amplifiers and preamps** |
+| Neural Preamp | A collection of 39 neural network-based guitar amplifier preamp simulations | [Go to](https://github.com/FMR-Labs/NeuralPreamp) | [Latest](https://github.com/FMR-Labs/NeuralPreamp/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png">  <img alt="macOS" title="macOS" src="docs/macOS.png"> |
+| **Drive and distortion** |
+| Brit Crusher | The Brit sound in a 3 channels guitar overdrive pedal | [Go to](https://github.com/FMR-Labs/NeuralPreamp) | [Latest](https://github.com/FMR-Labs/NeuralPreamp/releases/latest) | VST3 |  <img alt="Win" title="Win" src="docs/Win.png"> |
+| Bulb Mourner | Two iconic color guitar overdrive in one pedal | [Go to](https://github.com/FMR-Labs/BulbMourner) | [Latest](https://github.com/FMR-Labs/BulbMourner/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| Great Bungle | The legendary Big Muff, but with more versatility | [Go to](https://github.com/FMR-Labs/GreatBungle) | [Latest](https://github.com/FMR-Labs/GreatBungle/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> | 
+| Neural Drive | Eight classic overdrives. One powerful tool | [Go to](https://github.com/FMR-Labs/NeuralDrive) | [Latest](https://github.com/FMR-Labs/NeuralDrive/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| Rodent Buster | An iconic guitar distortion pedals, inspired by ProCo Rat | [Go to](https://github.com/FMR-Labs/RodentBuster) | [Latest](https://github.com/FMR-Labs/RodentBuster/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| Super Spindle | The legendary Axis Fuzz followed by a 3-band EQ | [Go to](https://github.com/FMR-Labs/SuperSpindle) | [Latest](https://github.com/FMR-Labs/SuperSpindle/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| Tape Writer | Inspired by the legendary Echoplex preamp | [Go to](https://github.com/FMR-Labs/TapeWriter) | [Latest](https://github.com/FMR-Labs/TapeWriter/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| **Dynamics, modulation and time** |
+| Lump Sander | Just a compressor, built to give you control over your sound | [Go to](https://github.com/FMR-Labs/LumpSander) | [Latest](https://github.com/FMR-Labs/LumpSander/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| Sound Bouncer | A subtly modulated delay with three carefully crafted algorithmic reverbs | [Go to](https://github.com/FMR-Labs/SoundBouncer) | [Latest](https://github.com/FMR-Labs/SoundBouncer/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| Space Maker | From Small Rooms to Infinite Spaces | [Go to](https://github.com/FMR-Labs/SpaceMaker) | [Latest](https://github.com/FMR-Labs/SpaceMaker/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| Time Cooker | Four classic modulation effects with two tremolos | [Go to](https://github.com/FMR-Labs/TimeCooker) | [Latest](https://github.com/FMR-Labs/TimeCooker/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
 
 ## Good to know
 
-> [!IMPORTANT]
-> Amplifier and preamp plugins model **the preamp section only**. For a realistic guitar tone, place a **cabinet simulator / Impulse Response (IR) loader** right after them in your signal chain.
-
-* **Platform:** Windows VST3 (64-bit). A Mac version is planned.
+* **Platforms:** Windows and macOS VST3 (64-bit).
 * **Price:** free. Use them in personal and commercial music productions.
 * **Source code:** the iPlug2 wrapper and UI of the plugins are published here under the MIT License. The **audio engines and neural models are closed source** and not included, so the repositories cannot be compiled as they are.
 
 ## Support the project
 
 If you enjoy these tools, you can support future development on **[Ko-fi](https://ko-fi.com/fmrlabs)**. Feedback and bug reports are welcome through the issues of each repository, or at FMRLabsVST@gmail.com.
-
----
 
 ## License and notices
 
