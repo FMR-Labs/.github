@@ -1,6 +1,7 @@
 # FMR Labs
 
 **Guitar tone, neural modeling, virtual analog.**
+
 Free VST3 plugins for guitarists, built around small neural networks that run in real time.
 
 > **Explore. Craft. Find. Enjoy your own sound!**
@@ -23,25 +24,25 @@ FMR Labs is an independent audio research and development project. We model guit
 
 | Name | Description | Repository | Release | Formats | Platforms |
 |---|---|---|---|---|---|
-| **Amplifiers and preamps** |
-| Neural Preamp | A collection of 39 neural network-based guitar amplifier preamp simulations | [Go to](https://github.com/FMR-Labs/NeuralPreamp) | [Latest](https://github.com/FMR-Labs/NeuralPreamp/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png">  <img alt="macOS" title="macOS" src="docs/macOS.png"> |
-| **Drive and distortion** |
-| Brit Crusher | The Brit sound in a 3 channels guitar overdrive pedal | [Go to](https://github.com/FMR-Labs/NeuralPreamp) | [Latest](https://github.com/FMR-Labs/NeuralPreamp/releases/latest) | VST3 |  <img alt="Win" title="Win" src="docs/Win.png"> |
-| Bulb Mourner | Two iconic color guitar overdrive in one pedal | [Go to](https://github.com/FMR-Labs/BulbMourner) | [Latest](https://github.com/FMR-Labs/BulbMourner/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| Great Bungle | The legendary Big Muff, but with more versatility | [Go to](https://github.com/FMR-Labs/GreatBungle) | [Latest](https://github.com/FMR-Labs/GreatBungle/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> | 
-| Neural Drive | Eight classic overdrives. One powerful tool | [Go to](https://github.com/FMR-Labs/NeuralDrive) | [Latest](https://github.com/FMR-Labs/NeuralDrive/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| Rodent Buster | An iconic guitar distortion pedals, inspired by ProCo Rat | [Go to](https://github.com/FMR-Labs/RodentBuster) | [Latest](https://github.com/FMR-Labs/RodentBuster/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| Super Spindle | The legendary Axis Fuzz followed by a 3-band EQ | [Go to](https://github.com/FMR-Labs/SuperSpindle) | [Latest](https://github.com/FMR-Labs/SuperSpindle/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| Tape Writer | Inspired by the legendary Echoplex preamp | [Go to](https://github.com/FMR-Labs/TapeWriter) | [Latest](https://github.com/FMR-Labs/TapeWriter/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| **Dynamics, modulation and time** |
-| Lump Sander | Just a compressor, built to give you control over your sound | [Go to](https://github.com/FMR-Labs/LumpSander) | [Latest](https://github.com/FMR-Labs/LumpSander/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| Sound Bouncer | A subtly modulated delay with three carefully crafted algorithmic reverbs | [Go to](https://github.com/FMR-Labs/SoundBouncer) | [Latest](https://github.com/FMR-Labs/SoundBouncer/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| Space Maker | From Small Rooms to Infinite Spaces | [Go to](https://github.com/FMR-Labs/SpaceMaker) | [Latest](https://github.com/FMR-Labs/SpaceMaker/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
-| Time Cooker | Four classic modulation effects with two tremolos | [Go to](https://github.com/FMR-Labs/TimeCooker) | [Latest](https://github.com/FMR-Labs/TimeCooker/releases/latest) | VST3 | <img alt="Win" title="Win" src="docs/Win.png"> |
+| | **Amplifiers and preamps** |
+| Neural Preamp | A collection of 39 neural network-based guitar amplifier preamp simulations | [Go to](https://github.com/FMR-Labs/NeuralPreamp) | [Latest](https://github.com/FMR-Labs/NeuralPreamp/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png">  <img alt="macOS" title="macOS" src="docs/macOS.png"></p> |
+| | **Drive and distortion** |
+| Brit Crusher | The Brit sound in a 3 channels guitar overdrive pedal | [Go to](https://github.com/FMR-Labs/NeuralPreamp) | [Latest](https://github.com/FMR-Labs/NeuralPreamp/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Bulb Mourner | Two iconic color guitar overdrive in one pedal | [Go to](https://github.com/FMR-Labs/BulbMourner) | [Latest](https://github.com/FMR-Labs/BulbMourner/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Great Bungle | The legendary Big Muff, but with more versatility | [Go to](https://github.com/FMR-Labs/GreatBungle) | [Latest](https://github.com/FMR-Labs/GreatBungle/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> | 
+| Neural Drive | Eight classic overdrives. One powerful tool | [Go to](https://github.com/FMR-Labs/NeuralDrive) | [Latest](https://github.com/FMR-Labs/NeuralDrive/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Rodent Buster | An iconic guitar distortion pedals, inspired by ProCo Rat | [Go to](https://github.com/FMR-Labs/RodentBuster) | [Latest](https://github.com/FMR-Labs/RodentBuster/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Super Spindle | The legendary Axis Fuzz followed by a 3-band EQ | [Go to](https://github.com/FMR-Labs/SuperSpindle) | [Latest](https://github.com/FMR-Labs/SuperSpindle/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Tape Writer | Inspired by the legendary Echoplex preamp | [Go to](https://github.com/FMR-Labs/TapeWriter) | [Latest](https://github.com/FMR-Labs/TapeWriter/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| | **Dynamics, modulation and time effects** |
+| Lump Sander | Just a compressor, built to give you control over your sound | [Go to](https://github.com/FMR-Labs/LumpSander) | [Latest](https://github.com/FMR-Labs/LumpSander/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Sound Bouncer | A subtly modulated delay with three carefully crafted algorithmic reverbs | [Go to](https://github.com/FMR-Labs/SoundBouncer) | [Latest](https://github.com/FMR-Labs/SoundBouncer/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Space Maker | From Small Rooms to Infinite Spaces | [Go to](https://github.com/FMR-Labs/SpaceMaker) | [Latest](https://github.com/FMR-Labs/SpaceMaker/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Time Cooker | Four classic modulation effects with two tremolos | [Go to](https://github.com/FMR-Labs/TimeCooker) | [Latest](https://github.com/FMR-Labs/TimeCooker/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
 
 ## Good to know
 
-* **Platforms:** Windows and macOS VST3 (64-bit).
+* **Platforms:** Windows (64-bit) and macOS (universal: Apple Silicon and Intel, macOS 13+).
 * **Price:** free. Use them in personal and commercial music productions.
 * **Source code:** the iPlug2 wrapper and UI of the plugins are published here under the MIT License. The **audio engines and neural models are closed source** and not included, so the repositories cannot be compiled as they are.
 
