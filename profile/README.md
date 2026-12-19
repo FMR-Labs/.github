@@ -58,4 +58,5 @@ If you enjoy these tools, you can support future development on **[Ko-fi](https:
 
 *FMR Labs is an independent personal project and is not affiliated with FMR Audio.*
 *VST is a trademark of Steinberg Media Technologies GmbH.*
+*Audio Unit is a trademark of Apple, Inc.*
 *All amplifier, pedal and brand names are trademarks of their respective owners. They are used for identification purposes only; FMR Labs is not affiliated with, endorsed or sponsored by any of them.*
