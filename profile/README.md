@@ -38,7 +38,7 @@ FMR Labs is an independent audio research and development project. We model guit
 | Lump Sander | Just a compressor, built to give you control over your sound | [Go to](https://github.com/FMR-Labs/LumpSander) | [Latest](https://github.com/FMR-Labs/LumpSander/releases/latest) | VST3 CLAP AU | <p align="center"><img alt="Win" title="Win" src="docs/Win.png">  <img alt="macOS" title="macOS" src="docs/macOS.png"></p> |
 | Sound Bouncer | A subtly modulated delay with three carefully crafted algorithmic reverbs | [Go to](https://github.com/FMR-Labs/SoundBouncer) | [Latest](https://github.com/FMR-Labs/SoundBouncer/releases/latest) | VST3 CLAP AU | <p align="center"><img alt="Win" title="Win" src="docs/Win.png">  <img alt="macOS" title="macOS" src="docs/macOS.png"></p> |
 | Space Maker | From Small Rooms to Infinite Spaces | [Go to](https://github.com/FMR-Labs/SpaceMaker) | [Latest](https://github.com/FMR-Labs/SpaceMaker/releases/latest) | ST3 CLAP AU | <p align="center"><img alt="Win" title="Win" src="docs/Win.png">  <img alt="macOS" title="macOS" src="docs/macOS.png"></p> |
-| Time Cooker | Four classic modulation effects with two tremolos | [Go to](https://github.com/FMR-Labs/TimeCooker) | [Latest](https://github.com/FMR-Labs/TimeCooker/releases/latest) | VST3 | <p align="center"><img alt="Win" title="Win" src="docs/Win.png"></p> |
+| Time Cooker | Four classic modulation effects with two tremolos | [Go to](https://github.com/FMR-Labs/TimeCooker) | [Latest](https://github.com/FMR-Labs/TimeCooker/releases/latest) | VST3 CLAP AU | <p align="center"><img alt="Win" title="Win" src="docs/Win.png">  <img alt="macOS" title="macOS" src="docs/macOS.png"></p> |
 
 ## Good to know
 
